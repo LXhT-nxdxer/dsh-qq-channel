@@ -1,0 +1,70 @@
+{
+  "messages": [
+    {
+      "sender": {
+        "user_id": 10001,
+        "nickname": "示例用户",
+        "card": ""
+      },
+      "message": [
+        {
+          "type": "text",
+          "data": {
+            "text": "第一条示例正文"
+          }
+        }
+      ],
+      "raw_message": ""
+    },
+    {
+      "sender": {
+        "user_id": 10001,
+        "nickname": "示例用户",
+        "card": ""
+      },
+      "message": [
+        {
+          "type": "image",
+          "data": {
+            "file": "2.png",
+            "url": "https://example.invalid/2.png"
+          }
+        }
+      ],
+      "raw_message": ""
+    },
+    {
+      "sender": {
+        "user_id": 10001,
+        "nickname": "示例用户",
+        "card": ""
+      },
+      "message": [
+        {
+          "type": "text",
+          "data": {
+            "text": "第二条示例正文"
+          }
+        }
+      ],
+      "raw_message": ""
+    },
+    {
+      "sender": {
+        "user_id": 10001,
+        "nickname": "示例用户",
+        "card": ""
+      },
+      "message": [
+        {
+          "type": "image",
+          "data": {
+            "file": "4.png",
+            "url": "https://example.invalid/4.png"
+          }
+        }
+      ],
+      "raw_message": ""
+    }
+  ]
+}
